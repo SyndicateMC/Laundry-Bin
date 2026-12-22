@@ -36,6 +36,8 @@ Other miscellaneous content includes *Grass Seeds* and *Humus*, items that allow
 *    [Caverns & Chasms](https://www.curseforge.com/minecraft/mc-mods/caverns-and-chasms)
 *    [Clayworks](https://www.curseforge.com/minecraft/mc-mods/clayworks)
 
+![divvy](https://github.com/SyndicateMC/Laundry-Bin/blob/main/General/Icons/divider.png?raw=true)
+
 ### 📩**Contact & Community:**
 
 If you like our projects and would like to see more of us, join us in the official [Syndicate Discord](https://discord.gg/2ZgnhQntGy)! 
