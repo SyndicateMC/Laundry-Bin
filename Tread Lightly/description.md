@@ -1,3 +1,5 @@
+![BANNER!](https://github.com/SyndicateMC/Laundry-Bin/blob/main/Tread%20Lightly/Icons/banner.png?raw=true)
+
 ### 📄**Gist:**
 
 Tread Lightly is a relatively small mod that aims to expand the ground and ground cover of Minecraft's base biome generation and exploration through the addition of extra foliage, stone, and miscellaneous litter.
